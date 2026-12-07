@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Velora: premium e-commerce storefront
 
 A complete, working online store built with **React 19 + Vite + Tailwind CSS**, with a **Supabase** backend
@@ -79,3 +80,6 @@ Deploy it to Vercel, Netlify, Cloudflare Pages or any static host, and set the s
 
 Product photos are free-to-use images from [Unsplash](https://unsplash.com/license). Replace them with
 your own product photography before going live.
+=======
+# velora
+>>>>>>> b21a982dd6f1fe95d9df9ffed6346b48b8b8e1ca
